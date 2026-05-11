@@ -13,3 +13,6 @@ out
 *~
 
 test-output
+dependency-reduced-pom.xml
+jcstress-results-*.bin.gz
+results/
